@@ -1,0 +1,6 @@
+2026-10-13T15:47:26+08:00
+name, compute_cap, driver_version, memory.total [MiB], power.limit [W]
+NVIDIA GeForce RTX 4090, 8.9, 580.76.05, 24564 MiB, 450.00 W
+Build cuda_11.8.r11.8/compiler.31833905_0
+Linux autodl-container-7e674e82f3-d3f34c76 5.15.0-97-generic #107-Ubuntu SMP Wed Feb 7 13:26:48 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+batch=4096 runs=10 modes=mode1,mode3,mode5,modeT configs=full,no_o1,no_o4,no_o1_o4

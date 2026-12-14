@@ -1,0 +1,2 @@
+timestamp, name, driver_version, pstate, clocks.current.graphics [MHz], clocks.current.memory [MHz], power.limit [W]
+2026/08/26 13:18:29.476, NVIDIA GeForce RTX 4090, 595.71.05, P8, 210 MHz, 405 MHz, 450.00 W

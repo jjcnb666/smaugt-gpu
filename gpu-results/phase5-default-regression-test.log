@@ -1,0 +1,64 @@
+built build-make-cuda/bin/smaugt-gpu-mode1-bench (sm_89)
+built build-make-cuda/bin/smaugt-gpu-mode3-bench (sm_89)
+built build-make-cuda/bin/smaugt-gpu-mode5-bench (sm_89)
+built build-make-cuda/bin/smaugt-gpu-modeT-bench (sm_89)
+===== correctness mode1 batch=4 =====
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4 time_ms=1.245 throughput=3212 ops/s mismatches=0
+matrix_add batch=4 mismatches=0
+matrix_sub batch=4 mismatches=0
+shake256 batch=4 mismatch=0
+expand_a batch=4 mismatches=0
+expand_r batch=4 mismatches=0
+samplers batch=4 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=4 mismatches=0
+kem_enc batch=4 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=4 valid_mismatches=0 invalid_mismatches=0
+keypair batch=4 pk_mismatches=0 sk_mismatches=0
+layout batch=4 mismatches=0
+kem_throughput batch=4 keygen_ms=0.175 keygen_ops_s=22853 enc_ms=0.147 enc_ops_s=27124 dec_ms=0.228 dec_ops_s=17508 ss_mismatches=0
+kem_device_pipeline batch=4 keygen_ms=0.160 keygen_ops_s=24973 enc_ms=0.134 enc_ops_s=29926 dec_ms=0.219 dec_ops_s=18240 ss_mismatches=0
+===== correctness mode3 batch=4 =====
+mode=smaugt_mode3 N=256 K=3 execution=operator-block batch=4 time_ms=1.489 throughput=2687 ops/s mismatches=0
+matrix_add batch=4 mismatches=0
+matrix_sub batch=4 mismatches=0
+shake256 batch=4 mismatch=0
+expand_a batch=4 mismatches=0
+expand_r batch=4 mismatches=0
+samplers batch=4 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=4 mismatches=0
+kem_enc batch=4 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=4 valid_mismatches=0 invalid_mismatches=0
+keypair batch=4 pk_mismatches=0 sk_mismatches=0
+layout batch=4 mismatches=0
+kem_throughput batch=4 keygen_ms=0.231 keygen_ops_s=17340 enc_ms=0.245 enc_ops_s=16316 dec_ms=0.362 dec_ops_s=11050 ss_mismatches=0
+kem_device_pipeline batch=4 keygen_ms=0.228 keygen_ops_s=17509 enc_ms=0.223 enc_ops_s=17958 dec_ms=0.350 dec_ops_s=11431 ss_mismatches=0
+===== correctness mode5 batch=4 =====
+mode=smaugt_mode5 N=256 K=4 execution=operator-block batch=4 time_ms=1.321 throughput=3028 ops/s mismatches=0
+matrix_add batch=4 mismatches=0
+matrix_sub batch=4 mismatches=0
+shake256 batch=4 mismatch=0
+expand_a batch=4 mismatches=0
+expand_r batch=4 mismatches=0
+samplers batch=4 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=4 mismatches=0
+kem_enc batch=4 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=4 valid_mismatches=0 invalid_mismatches=0
+keypair batch=4 pk_mismatches=0 sk_mismatches=0
+layout batch=4 mismatches=0
+kem_throughput batch=4 keygen_ms=0.244 keygen_ops_s=16392 enc_ms=0.273 enc_ops_s=14630 dec_ms=0.429 dec_ops_s=9328 ss_mismatches=0
+kem_device_pipeline batch=4 keygen_ms=0.222 keygen_ops_s=17989 enc_ms=0.255 enc_ops_s=15702 dec_ms=0.411 dec_ops_s=9734 ss_mismatches=0
+===== correctness modeT batch=4 =====
+mode=smaugt_modet N=256 K=2 execution=operator-block batch=4 time_ms=1.389 throughput=2880 ops/s mismatches=0
+matrix_add batch=4 mismatches=0
+matrix_sub batch=4 mismatches=0
+shake256 batch=4 mismatch=0
+expand_a batch=4 mismatches=0
+expand_r batch=4 mismatches=0
+samplers batch=4 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=4 mismatches=0
+kem_enc batch=4 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=4 valid_mismatches=0 invalid_mismatches=0
+keypair batch=4 pk_mismatches=0 sk_mismatches=0
+layout batch=4 mismatches=0
+kem_throughput batch=4 keygen_ms=0.192 keygen_ops_s=20852 enc_ms=0.164 enc_ops_s=24390 dec_ms=0.245 dec_ops_s=16297 ss_mismatches=0
+kem_device_pipeline batch=4 keygen_ms=0.171 keygen_ops_s=23449 enc_ms=0.142 enc_ops_s=28133 dec_ms=0.233 dec_ops_s=17136 ss_mismatches=0

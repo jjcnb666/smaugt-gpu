@@ -1,0 +1,16 @@
+arithmetic_ablation=B2-O1-fused-plus-vector-Toom-materialized O2=off O3=off O5=off
+mode=smaugt_modet N=256 K=2 execution=operator-block batch=64 time_ms=1.776 throughput=36038 ops/s mismatches=0
+matrix_add batch=64 mismatches=0
+matrix_sub batch=64 mismatches=0
+shake256 batch=64 mismatch=0
+expand_a batch=64 mismatches=0
+expand_r batch=64 mismatches=0
+shake256_boundaries batch=64 mismatches=0
+samplers batch=64 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=64 mismatches=0
+kem_enc batch=64 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=64 valid_mismatches=0 invalid_mismatches=0
+keypair batch=64 pk_mismatches=0 sk_mismatches=0
+layout batch=64 mismatches=0
+kem_throughput batch=64 keygen_ms=0.262 keygen_ops_s=244162 enc_ms=0.230 enc_ops_s=278277 dec_ms=0.345 dec_ops_s=185758 ss_mismatches=0
+kem_device_pipeline batch=64 keygen_ms=0.215 keygen_ops_s=297441 enc_ms=0.191 enc_ops_s=334761 dec_ms=0.297 dec_ops_s=215666 ss_mismatches=0

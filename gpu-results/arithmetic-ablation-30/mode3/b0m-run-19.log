@@ -1,0 +1,4 @@
+arithmetic_ablation=B0m-schoolbook-materialized O2=off O3=off O5=off
+mode=smaugt_mode3 N=256 K=3 execution=operator-block batch=4096 time_ms=4.336 throughput=944733 ops/s mismatches=0
+kem_throughput batch=4096 keygen_ms=12.501 keygen_ops_s=327655 enc_ms=6.741 enc_ops_s=607646 dec_ms=5.119 dec_ops_s=800226 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=1.948 keygen_ops_s=2102872 enc_ms=2.340 enc_ops_s=1750122 dec_ms=2.959 dec_ops_s=1384220 ss_mismatches=0

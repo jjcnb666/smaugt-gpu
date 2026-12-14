@@ -1,0 +1,4 @@
+mode=smaugt_mode5 N=256 K=4 execution=operator-block batch=4096 time_ms=3.972 throughput=1031194 ops/s mismatches=0
+vec_o4 batch=4096 verified=64 v0_ms=4.734 o4_ms=3.539 v0_mismatches=0 o4_mismatches=0
+kem_throughput batch=4096 keygen_ms=13.025 keygen_ops_s=314464 enc_ms=8.534 enc_ops_s=479944 dec_ms=6.751 dec_ops_s=606752 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=3.191 keygen_ops_s=1283730 enc_ms=3.406 enc_ops_s=1202436 dec_ms=4.020 dec_ops_s=1018943 ss_mismatches=0

@@ -1,0 +1,4 @@
+arithmetic_ablation=B2-O1-fused-plus-vector-Toom-materialized O2=off O3=off O5=off
+mode=smaugt_mode3 N=256 K=3 execution=operator-block batch=4096 time_ms=4.363 throughput=938747 ops/s mismatches=0
+kem_throughput batch=4096 keygen_ms=12.741 keygen_ops_s=321476 enc_ms=6.165 enc_ops_s=664449 dec_ms=4.355 dec_ops_s=940599 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=1.562 keygen_ops_s=2621881 enc_ms=1.797 enc_ops_s=2279790 dec_ms=2.260 dec_ops_s=1812763 ss_mismatches=0

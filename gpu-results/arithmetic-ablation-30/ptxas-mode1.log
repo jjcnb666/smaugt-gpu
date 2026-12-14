@@ -1,0 +1,157 @@
+ptxas info    : 0 bytes gmem, 296 bytes cmem[3]
+ptxas info    : Compiling entry function '_Z25vec_vec_toom_exact_kernelPsPKsS1_mj' for 'sm_89'
+ptxas info    : Function properties for _Z25vec_vec_toom_exact_kernelPsPKsS1_mj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, 3570 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z14vec_vec_kernelPsPKsS1_mj' for 'sm_89'
+ptxas info    : Function properties for _Z14vec_vec_kernelPsPKsS1_mj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 35 registers, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z28matrix_vec_toom_fused_kernelPsPKsS1_mjii' for 'sm_89'
+ptxas info    : Function properties for _Z28matrix_vec_toom_fused_kernelPsPKsS1_mjii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, 4594 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z28vector_product_reduce_kernelPsPKsmj' for 'sm_89'
+ptxas info    : Function properties for _Z28vector_product_reduce_kernelPsPKsmj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z28matrix_product_reduce_kernelPsPKsmji' for 'sm_89'
+ptxas info    : Function properties for _Z28matrix_product_reduce_kernelPsPKsmji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26vector_product_toom_kernelPsPKsS1_mj' for 'sm_89'
+ptxas info    : Function properties for _Z26vector_product_toom_kernelPsPKsS1_mj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, 4594 bytes smem, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26matrix_product_toom_kernelPsPKsS1_mji' for 'sm_89'
+ptxas info    : Function properties for _Z26matrix_product_toom_kernelPsPKsS1_mji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, 4594 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z32vector_product_schoolbook_kernelPsPKsS1_mj' for 'sm_89'
+ptxas info    : Function properties for _Z32vector_product_schoolbook_kernelPsPKsS1_mj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z32matrix_product_schoolbook_kernelPsPKsS1_mji' for 'sm_89'
+ptxas info    : Function properties for _Z32matrix_product_schoolbook_kernelPsPKsS1_mji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z17matrix_vec_kernelPsPKsS1_mjii' for 'sm_89'
+ptxas info    : Function properties for _Z17matrix_vec_kernelPsPKsS1_mjii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z22poly_mul_serial_kernelPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z22poly_mul_serial_kernelPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, 4594 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26poly_mul_kernel_exact_warpPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z26poly_mul_kernel_exact_warpPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, 3570 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z15poly_mul_kernelPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z15poly_mul_kernelPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, 4594 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21decode_message_kernelPhPKsm' for 'sm_89'
+ptxas info    : Function properties for _Z21decode_message_kernelPhPKsm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21encode_message_kernelPsPKhm' for 'sm_89'
+ptxas info    : Function properties for _Z21encode_message_kernelPsPKhm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z23round_ciphertext_kernelPsmttj' for 'sm_89'
+ptxas info    : Function properties for _Z23round_ciphertext_kernelPsmttj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 8 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z24unpack_secret_key_kernelPsPKhm' for 'sm_89'
+ptxas info    : Function properties for _Z24unpack_secret_key_kernelPsPKhm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 11 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z22pack_secret_key_kernelPhPKsm' for 'sm_89'
+ptxas info    : Function properties for _Z22pack_secret_key_kernelPhPKsm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z27verify_select_stream_kernelPhPKjPKhS3_m' for 'sm_89'
+ptxas info    : Function properties for _Z27verify_select_stream_kernelPhPKjPKhS3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z20verify_select_kernelPhPKhS1_S1_S1_m' for 'sm_89'
+ptxas info    : Function properties for _Z20verify_select_kernelPhPKhS1_S1_S1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z30assemble_kem_secret_key_kernelPhPKhS1_S1_m' for 'sm_89'
+ptxas info    : Function properties for _Z30assemble_kem_secret_key_kernelPhPKhS1_S1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z19copy_segment_kernelPhmmPKhmmmm' for 'sm_89'
+ptxas info    : Function properties for _Z19copy_segment_kernelPhmmPKhmmmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26refresh_public_seed_kernelPhPKhmmS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z26refresh_public_seed_kernelPhPKhmmS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26compare_public_seed_kernelPhPKhS1_mmm' for 'sm_89'
+ptxas info    : Function properties for _Z26compare_public_seed_kernelPhPKhS1_mmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z23copy_public_seed_kernelPhmmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z23copy_public_seed_kernelPhmmPKhmmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 11 registers, 408 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z18unpack_poly_kernelPsmPKhmmjjjm' for 'sm_89'
+ptxas info    : Function properties for _Z18unpack_poly_kernelPsmPKhmmjjjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z24pack_poly_compare_kernelPKhmmPKsmjjjPjm' for 'sm_89'
+ptxas info    : Function properties for _Z24pack_poly_compare_kernelPKhmmPKsmjjjPjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 424 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z16pack_poly_kernelPhmmPKsmjjjm' for 'sm_89'
+ptxas info    : Function properties for _Z16pack_poly_kernelPhmmPKsmjjjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z14aos_soa_kernelPhPKhmmb' for 'sm_89'
+ptxas info    : Function properties for _Z14aos_soa_kernelPhPKhmmb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 385 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z16cbd_batch_kernelPsPKhmmi' for 'sm_89'
+ptxas info    : Function properties for _Z16cbd_batch_kernelPsPKhmmi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z25hash_g_split_batch_kernelPhmS_mPKhmmS1_mmm' for 'sm_89'
+ptxas info    : Function properties for _Z25hash_g_split_batch_kernelPhmS_mPKhmmS1_mmm
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 440 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z19hash_g_batch_kernelPhmPKhmmS1_mmm' for 'sm_89'
+ptxas info    : Function properties for _Z19hash_g_batch_kernelPhmPKhmmS1_mmm
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 424 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21sha3_256_batch_kernelPhmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21sha3_256_batch_kernelPhmPKhmmm
+    136 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21sha3_512_batch_kernelPhmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21sha3_512_batch_kernelPhmPKhmmm
+    72 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 400 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z21shake256_batch_kernelPhmPKhmmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21shake256_batch_kernelPhmPKhmmmm
+    336 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, 408 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z17d_gaussian_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z17d_gaussian_kernelPsPKhmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 103 registers, 384 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z15expand_s_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_s_kernelPsPKhmm
+    1392 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, 384 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z15expand_r_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_r_kernelPsPKhmm
+    96 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z15expand_a_kernelPsPKhmmS1_' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_a_kernelPsPKhmmS1_
+    320 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 392 bytes cmem[0]

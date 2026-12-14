@@ -1,0 +1,10 @@
+/build-make-cuda/
+*.o
+*.d
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+.DS_Store
+Thumbs.db

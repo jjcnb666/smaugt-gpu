@@ -1,0 +1,81 @@
+# c2c3c4c6
+## mode1 batch=256
+batch=256 one_stream_ms=0.789 sequential_half_ms=1.457 two_stream_ms=0.973 speedup_vs_one=0.811x speedup_vs_seq=1.498x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=256 item_bytes=32 total_mib=0.0 ms=0.009 effective_gbps=1.788 mismatches=0
+soa_roundtrip batch=256 item_bytes=1024 total_mib=0.2 ms=0.019 effective_gbps=27.642 mismatches=0
+soa_roundtrip batch=256 item_bytes=2048 total_mib=0.5 ms=0.029 effective_gbps=36.048 mismatches=0
+## mode3 batch=256
+batch=256 one_stream_ms=1.096 sequential_half_ms=1.959 two_stream_ms=1.276 speedup_vs_one=0.859x speedup_vs_seq=1.534x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=256 item_bytes=32 total_mib=0.0 ms=0.011 effective_gbps=1.446 mismatches=0
+soa_roundtrip batch=256 item_bytes=1536 total_mib=0.4 ms=0.025 effective_gbps=31.824 mismatches=0
+soa_roundtrip batch=256 item_bytes=4608 total_mib=1.1 ms=0.054 effective_gbps=43.876 mismatches=0
+## mode5 batch=256
+batch=256 one_stream_ms=1.306 sequential_half_ms=2.234 two_stream_ms=1.490 speedup_vs_one=0.877x speedup_vs_seq=1.499x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=256 item_bytes=32 total_mib=0.0 ms=0.009 effective_gbps=1.796 mismatches=0
+soa_roundtrip batch=256 item_bytes=2048 total_mib=0.5 ms=0.029 effective_gbps=35.970 mismatches=0
+soa_roundtrip batch=256 item_bytes=8192 total_mib=2.0 ms=0.088 effective_gbps=47.414 mismatches=0
+## modeT batch=256
+batch=256 one_stream_ms=0.784 sequential_half_ms=1.448 two_stream_ms=0.970 speedup_vs_one=0.809x speedup_vs_seq=1.493x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=256 item_bytes=16 total_mib=0.0 ms=0.009 effective_gbps=0.934 mismatches=0
+soa_roundtrip batch=256 item_bytes=1024 total_mib=0.2 ms=0.019 effective_gbps=27.989 mismatches=0
+soa_roundtrip batch=256 item_bytes=2048 total_mib=0.5 ms=0.029 effective_gbps=35.667 mismatches=0
+## mode1 batch=1024
+batch=1024 one_stream_ms=1.161 sequential_half_ms=1.818 two_stream_ms=1.257 speedup_vs_one=0.924x speedup_vs_seq=1.446x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=1024 item_bytes=32 total_mib=0.0 ms=0.010 effective_gbps=6.655 mismatches=0
+soa_roundtrip batch=1024 item_bytes=1024 total_mib=1.0 ms=0.052 effective_gbps=40.188 mismatches=0
+soa_roundtrip batch=1024 item_bytes=2048 total_mib=2.0 ms=0.096 effective_gbps=43.665 mismatches=0
+## mode3 batch=1024
+batch=1024 one_stream_ms=1.948 sequential_half_ms=2.659 two_stream_ms=1.914 speedup_vs_one=1.018x speedup_vs_seq=1.389x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=1024 item_bytes=32 total_mib=0.0 ms=0.010 effective_gbps=6.463 mismatches=0
+soa_roundtrip batch=1024 item_bytes=1536 total_mib=1.5 ms=0.073 effective_gbps=43.195 mismatches=0
+soa_roundtrip batch=1024 item_bytes=4608 total_mib=4.5 ms=0.209 effective_gbps=45.229 mismatches=0
+## mode5 batch=1024
+batch=1024 one_stream_ms=2.684 sequential_half_ms=3.447 two_stream_ms=2.595 speedup_vs_one=1.034x speedup_vs_seq=1.328x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=1024 item_bytes=32 total_mib=0.0 ms=0.009 effective_gbps=7.048 mismatches=0
+soa_roundtrip batch=1024 item_bytes=2048 total_mib=2.0 ms=0.094 effective_gbps=44.389 mismatches=0
+soa_roundtrip batch=1024 item_bytes=8192 total_mib=8.0 ms=0.329 effective_gbps=51.054 mismatches=0
+## modeT batch=1024
+batch=1024 one_stream_ms=1.058 sequential_half_ms=1.652 two_stream_ms=1.093 speedup_vs_one=0.969x speedup_vs_seq=1.512x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=1024 item_bytes=16 total_mib=0.0 ms=0.008 effective_gbps=4.065 mismatches=0
+soa_roundtrip batch=1024 item_bytes=1024 total_mib=1.0 ms=0.048 effective_gbps=44.045 mismatches=0
+soa_roundtrip batch=1024 item_bytes=2048 total_mib=2.0 ms=0.088 effective_gbps=47.740 mismatches=0
+## mode1 batch=4096
+batch=4096 one_stream_ms=2.724 sequential_half_ms=3.214 two_stream_ms=2.656 speedup_vs_one=1.026x speedup_vs_seq=1.210x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=4096 item_bytes=32 total_mib=0.1 ms=0.012 effective_gbps=22.415 mismatches=0
+soa_roundtrip batch=4096 item_bytes=1024 total_mib=4.0 ms=0.176 effective_gbps=47.556 mismatches=0
+soa_roundtrip batch=4096 item_bytes=2048 total_mib=8.0 ms=0.334 effective_gbps=50.229 mismatches=0
+## mode3 batch=4096
+batch=4096 one_stream_ms=5.126 sequential_half_ms=5.782 two_stream_ms=4.883 speedup_vs_one=1.050x speedup_vs_seq=1.184x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=4096 item_bytes=32 total_mib=0.1 ms=0.012 effective_gbps=21.337 mismatches=0
+soa_roundtrip batch=4096 item_bytes=1536 total_mib=6.0 ms=0.261 effective_gbps=48.286 mismatches=0
+soa_roundtrip batch=4096 item_bytes=4608 total_mib=18.0 ms=0.746 effective_gbps=50.631 mismatches=0
+## mode5 batch=4096
+batch=4096 one_stream_ms=8.056 sequential_half_ms=8.695 two_stream_ms=7.698 speedup_vs_one=1.047x speedup_vs_seq=1.130x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=4096 item_bytes=32 total_mib=0.1 ms=0.012 effective_gbps=21.233 mismatches=0
+soa_roundtrip batch=4096 item_bytes=2048 total_mib=8.0 ms=0.335 effective_gbps=50.062 mismatches=0
+soa_roundtrip batch=4096 item_bytes=8192 total_mib=32.0 ms=1.270 effective_gbps=52.836 mismatches=0
+## modeT batch=4096
+batch=4096 one_stream_ms=2.751 sequential_half_ms=3.241 two_stream_ms=2.707 speedup_vs_one=1.016x speedup_vs_seq=1.197x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=4096 item_bytes=16 total_mib=0.1 ms=0.010 effective_gbps=13.676 mismatches=0
+soa_roundtrip batch=4096 item_bytes=1024 total_mib=4.0 ms=0.178 effective_gbps=47.218 mismatches=0
+soa_roundtrip batch=4096 item_bytes=2048 total_mib=8.0 ms=0.335 effective_gbps=50.149 mismatches=0
+## mode1 batch=16384
+batch=16384 one_stream_ms=9.755 sequential_half_ms=10.130 two_stream_ms=9.538 speedup_vs_one=1.023x speedup_vs_seq=1.062x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=16384 item_bytes=32 total_mib=0.5 ms=0.027 effective_gbps=38.868 mismatches=0
+soa_roundtrip batch=16384 item_bytes=1024 total_mib=16.0 ms=0.716 effective_gbps=46.859 mismatches=0
+soa_roundtrip batch=16384 item_bytes=2048 total_mib=32.0 ms=1.353 effective_gbps=49.614 mismatches=0
+## mode3 batch=16384
+batch=16384 one_stream_ms=18.997 sequential_half_ms=19.402 two_stream_ms=18.577 speedup_vs_one=1.023x speedup_vs_seq=1.044x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=16384 item_bytes=32 total_mib=0.5 ms=0.028 effective_gbps=37.174 mismatches=0
+soa_roundtrip batch=16384 item_bytes=1536 total_mib=24.0 ms=1.045 effective_gbps=48.170 mismatches=0
+soa_roundtrip batch=16384 item_bytes=4608 total_mib=72.0 ms=2.933 effective_gbps=51.483 mismatches=0
+## mode5 batch=16384
+batch=16384 one_stream_ms=30.862 sequential_half_ms=31.399 two_stream_ms=30.302 speedup_vs_one=1.018x speedup_vs_seq=1.036x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=16384 item_bytes=32 total_mib=0.5 ms=0.027 effective_gbps=38.920 mismatches=0
+soa_roundtrip batch=16384 item_bytes=2048 total_mib=32.0 ms=1.363 effective_gbps=49.235 mismatches=0
+soa_roundtrip batch=16384 item_bytes=8192 total_mib=128.0 ms=5.198 effective_gbps=51.647 mismatches=0
+## modeT batch=16384
+batch=16384 one_stream_ms=9.739 sequential_half_ms=10.107 two_stream_ms=9.509 speedup_vs_one=1.024x speedup_vs_seq=1.063x cross_stream_diff=0 one_ss_enc_dec_diff=0 two_ss_enc_dec_diff=0
+soa_roundtrip batch=16384 item_bytes=16 total_mib=0.2 ms=0.013 effective_gbps=39.290 mismatches=0
+soa_roundtrip batch=16384 item_bytes=1024 total_mib=16.0 ms=0.711 effective_gbps=47.163 mismatches=0
+soa_roundtrip batch=16384 item_bytes=2048 total_mib=32.0 ms=1.356 effective_gbps=49.494 mismatches=0

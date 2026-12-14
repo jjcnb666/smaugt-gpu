@@ -1,0 +1,5 @@
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=256 time_ms=1.744 throughput=146800 ops/s mismatches=0
+matrix_o1 batch=256 add_v0_ms=0.613 add_fused_ms=0.338 sub_v0_ms=0.207 sub_fused_ms=0.205 add_mismatches=0 sub_mismatches=0
+vec_o4 batch=256 verified=64 v0_ms=0.133 o4_ms=0.123 v0_mismatches=0 o4_mismatches=0
+kem_throughput batch=256 keygen_ms=2.873 keygen_ops_s=89117 enc_ms=2.078 enc_ops_s=123210 dec_ms=1.171 dec_ops_s=218571 ss_mismatches=0
+kem_device_pipeline batch=256 keygen_ms=0.238 keygen_ops_s=1077609 enc_ms=0.226 enc_ops_s=1130288 dec_ms=0.342 dec_ops_s=749009 ss_mismatches=0

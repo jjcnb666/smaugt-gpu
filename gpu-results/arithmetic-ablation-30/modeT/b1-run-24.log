@@ -1,0 +1,4 @@
+arithmetic_ablation=B1-Toom-materialized O2=off O3=off O5=off
+mode=smaugt_modet N=256 K=2 execution=operator-block batch=4096 time_ms=4.497 throughput=910909 ops/s mismatches=0
+kem_throughput batch=4096 keygen_ms=9.713 keygen_ops_s=421685 enc_ms=3.843 enc_ops_s=1065876 dec_ms=2.875 dec_ops_s=1424705 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.773 keygen_ops_s=5298472 enc_ms=0.895 enc_ops_s=4577196 dec_ms=1.221 dec_ops_s=3355589 ss_mismatches=0

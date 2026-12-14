@@ -1,0 +1,184 @@
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/cbd.c -o build-make-cuda/mode1/obj/cpu/cbd.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/fips202.c -o build-make-cuda/mode1/obj/cpu/fips202.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/ciphertext.c -o build-make-cuda/mode1/obj/cpu/ciphertext.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/packring.c -o build-make-cuda/mode1/obj/cpu/packring.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/dg.c -o build-make-cuda/mode1/obj/cpu/dg.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/hwt.c -o build-make-cuda/mode1/obj/cpu/hwt.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/verify.c -o build-make-cuda/mode1/obj/cpu/verify.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/pack.c -o build-make-cuda/mode1/obj/cpu/pack.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/kem.c -o build-make-cuda/mode1/obj/cpu/kem.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/key.c -o build-make-cuda/mode1/obj/cpu/key.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/hash.c -o build-make-cuda/mode1/obj/cpu/hash.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/indcpa.c -o build-make-cuda/mode1/obj/cpu/indcpa.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/toomcook.c -o build-make-cuda/mode1/obj/cpu/toomcook.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/poly.c -o build-make-cuda/mode1/obj/cpu/poly.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+gcc -O3 -DNDEBUG -std=c11 -Wall -Wextra -fPIC -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu -MMD -MP -c reference_implementation/src/randombytes.c -o build-make-cuda/mode1/obj/cpu/randombytes.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+nvcc -O3 -DNDEBUG -std=c++14 -lineinfo -Xptxas=-v -gencode arch=compute_89,code=sm_89 -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu \
+  -Xcompiler -fPIC -MMD -MP -c reference_implementation/gpu/smaugt_gpu.cu -o build-make-cuda/mode1/obj/gpu/smaugt_gpu.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+ptxas info    : 0 bytes gmem, 296 bytes cmem[3]
+ptxas info    : Compiling entry function '_Z14vec_vec_kernelPsPKsS1_mj' for 'sm_89'
+ptxas info    : Function properties for _Z14vec_vec_kernelPsPKsS1_mj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 35 registers, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z32matrix_vec_expand_r_fused_kernelPsPKsS1_mjiii' for 'sm_89'
+ptxas info    : Function properties for _Z32matrix_vec_expand_r_fused_kernelPsPKsS1_mjiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, 4594 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z28matrix_vec_toom_fused_kernelPsPKsS1_mjii' for 'sm_89'
+ptxas info    : Function properties for _Z28matrix_vec_toom_fused_kernelPsPKsS1_mjii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, 3570 bytes smem, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z17matrix_vec_kernelPsPKsS1_mjii' for 'sm_89'
+ptxas info    : Function properties for _Z17matrix_vec_kernelPsPKsS1_mjii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, 396 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z22poly_mul_serial_kernelPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z22poly_mul_serial_kernelPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, 4594 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z26poly_mul_kernel_exact_warpPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z26poly_mul_kernel_exact_warpPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, 3570 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z15poly_mul_kernelPsPKsS1_m' for 'sm_89'
+ptxas info    : Function properties for _Z15poly_mul_kernelPsPKsS1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, 4594 bytes smem, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21decode_message_kernelPhPKsm' for 'sm_89'
+ptxas info    : Function properties for _Z21decode_message_kernelPhPKsm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21encode_message_kernelPsPKhm' for 'sm_89'
+ptxas info    : Function properties for _Z21encode_message_kernelPsPKhm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z23round_ciphertext_kernelPsmttj' for 'sm_89'
+ptxas info    : Function properties for _Z23round_ciphertext_kernelPsmttj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 8 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z24unpack_secret_key_kernelPsPKhm' for 'sm_89'
+ptxas info    : Function properties for _Z24unpack_secret_key_kernelPsPKhm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 11 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z22pack_secret_key_kernelPhPKsm' for 'sm_89'
+ptxas info    : Function properties for _Z22pack_secret_key_kernelPhPKsm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z27verify_select_stream_kernelPhPKjPKhS3_m' for 'sm_89'
+ptxas info    : Function properties for _Z27verify_select_stream_kernelPhPKjPKhS3_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z20verify_select_kernelPhPKhS1_S1_S1_m' for 'sm_89'
+ptxas info    : Function properties for _Z20verify_select_kernelPhPKhS1_S1_S1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z30assemble_kem_secret_key_kernelPhPKhS1_S1_m' for 'sm_89'
+ptxas info    : Function properties for _Z30assemble_kem_secret_key_kernelPhPKhS1_S1_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z19copy_segment_kernelPhmmPKhmmmm' for 'sm_89'
+ptxas info    : Function properties for _Z19copy_segment_kernelPhmmPKhmmmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z23copy_public_seed_kernelPhmmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z23copy_public_seed_kernelPhmmPKhmmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 11 registers, 408 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z18unpack_poly_kernelPsmPKhmmjjjm' for 'sm_89'
+ptxas info    : Function properties for _Z18unpack_poly_kernelPsmPKhmmjjjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z24pack_poly_compare_kernelPKhmmPKsmjjjPjm' for 'sm_89'
+ptxas info    : Function properties for _Z24pack_poly_compare_kernelPKhmmPKsmjjjPjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 424 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z16pack_poly_kernelPhmmPKsmjjjm' for 'sm_89'
+ptxas info    : Function properties for _Z16pack_poly_kernelPhmmPKsmjjjm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 416 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z14aos_soa_kernelPhPKhmmb' for 'sm_89'
+ptxas info    : Function properties for _Z14aos_soa_kernelPhPKhmmb
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 385 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z16cbd_batch_kernelPsPKhmmi' for 'sm_89'
+ptxas info    : Function properties for _Z16cbd_batch_kernelPsPKhmmi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, 388 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z25hash_g_split_batch_kernelPhmS_mPKhmmS1_mmm' for 'sm_89'
+ptxas info    : Function properties for _Z25hash_g_split_batch_kernelPhmS_mPKhmmS1_mmm
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 440 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z19hash_g_batch_kernelPhmPKhmmS1_mmm' for 'sm_89'
+ptxas info    : Function properties for _Z19hash_g_batch_kernelPhmPKhmmS1_mmm
+    208 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 424 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21sha3_256_batch_kernelPhmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21sha3_256_batch_kernelPhmPKhmmm
+    136 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z21sha3_512_batch_kernelPhmPKhmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21sha3_512_batch_kernelPhmPKhmmm
+    72 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 400 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z21shake256_batch_kernelPhmPKhmmmm' for 'sm_89'
+ptxas info    : Function properties for _Z21shake256_batch_kernelPhmPKhmmmm
+    336 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, 408 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z17d_gaussian_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z17d_gaussian_kernelPsPKhmm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 103 registers, 384 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z15expand_s_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_s_kernelPsPKhmm
+    1392 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, 384 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_Z15expand_r_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_r_kernelPsPKhmm
+    96 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z15expand_a_kernelPsPKhmm' for 'sm_89'
+ptxas info    : Function properties for _Z15expand_a_kernelPsPKhmm
+    320 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, 384 bytes cmem[0]
+/etc/bash.bashrc: line 7: PS1: unbound variable
+nvcc -O3 -DNDEBUG -std=c++14 -lineinfo -Xptxas=-v -gencode arch=compute_89,code=sm_89 -DSMAUGT_CONFIG_MODE=SMAUGT_MODE1 -Ireference_implementation/include -Ireference_implementation/gpu \
+  -Xcompiler -fPIC -MMD -MP -c reference_implementation/gpu/smaugt_gpu_bench.cu -o build-make-cuda/mode1/obj/gpu/smaugt_gpu_bench.o
+/etc/bash.bashrc: line 7: PS1: unbound variable
+ptxas info    : 0 bytes gmem
+/etc/bash.bashrc: line 7: PS1: unbound variable
+nvcc -gencode arch=compute_89,code=sm_89 -o build-make-cuda/bin/smaugt-gpu-mode1-bench build-make-cuda/mode1/obj/cpu/cbd.o build-make-cuda/mode1/obj/cpu/fips202.o build-make-cuda/mode1/obj/cpu/ciphertext.o build-make-cuda/mode1/obj/cpu/packring.o build-make-cuda/mode1/obj/cpu/dg.o build-make-cuda/mode1/obj/cpu/hwt.o build-make-cuda/mode1/obj/cpu/verify.o build-make-cuda/mode1/obj/cpu/pack.o build-make-cuda/mode1/obj/cpu/kem.o build-make-cuda/mode1/obj/cpu/key.o build-make-cuda/mode1/obj/cpu/hash.o build-make-cuda/mode1/obj/cpu/indcpa.o build-make-cuda/mode1/obj/cpu/toomcook.o build-make-cuda/mode1/obj/cpu/poly.o build-make-cuda/mode1/obj/cpu/randombytes.o build-make-cuda/mode1/obj/gpu/smaugt_gpu.o build-make-cuda/mode1/obj/gpu/smaugt_gpu_bench.o -Xcompiler -pthread
+/etc/bash.bashrc: line 7: PS1: unbound variable
+/etc/bash.bashrc: line 7: PS1: unbound variable
+built build-make-cuda/bin/smaugt-gpu-mode1-bench (sm_89)

@@ -1,0 +1,17 @@
+========= COMPUTE-SANITIZER
+mode=smaugt_mode5 N=256 K=4 execution=operator-block batch=4 time_ms=14.793 throughput=270 ops/s mismatches=0
+matrix_add batch=4 mismatches=0
+matrix_sub batch=4 mismatches=0
+shake256 batch=4 mismatch=0
+expand_a batch=4 mismatches=0
+expand_r batch=4 mismatches=0
+shake256_boundaries batch=4 mismatches=0
+samplers batch=4 hwt_mismatches=0 gaussian_mismatches=0
+indcpa_enc batch=4 mismatches=0
+kem_enc batch=4 ct_mismatches=0 ss_mismatches=0
+kem_dec batch=4 valid_mismatches=0 invalid_mismatches=0
+keypair batch=4 pk_mismatches=0 sk_mismatches=0
+layout batch=4 mismatches=0
+kem_throughput batch=4 keygen_ms=5.885 keygen_ops_s=680 enc_ms=8.666 enc_ops_s=462 dec_ms=15.221 dec_ops_s=263 ss_mismatches=0
+kem_device_pipeline batch=4 keygen_ms=6.624 keygen_ops_s=604 enc_ms=8.745 enc_ops_s=457 dec_ms=16.829 dec_ops_s=238 ss_mismatches=0
+========= ERROR SUMMARY: 0 errors

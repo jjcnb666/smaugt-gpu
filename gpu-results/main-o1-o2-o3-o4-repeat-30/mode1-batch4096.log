@@ -1,0 +1,150 @@
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.975 throughput=1030422 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.230 add_fused_ms=6.388 sub_v0_ms=2.592 sub_fused_ms=2.354 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.591 c6_ms=1.452 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.400 keygen_ops_s=930991 enc_ms=3.397 enc_ops_s=1205757 dec_ms=2.542 dec_ops_s=1611590 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.815 keygen_ops_s=5023061 enc_ms=0.949 enc_ops_s=4314217 dec_ms=1.274 dec_ops_s=3216154 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.840 throughput=1066667 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.190 add_fused_ms=6.415 sub_v0_ms=2.613 sub_fused_ms=2.409 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.672 c6_ms=1.491 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.482 keygen_ops_s=913939 enc_ms=3.337 enc_ops_s=1227574 dec_ms=2.551 dec_ops_s=1605735 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5021823 enc_ms=0.948 enc_ops_s=4319372 dec_ms=1.269 dec_ops_s=3227067 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.791 throughput=1080497 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.016 add_fused_ms=6.275 sub_v0_ms=2.619 sub_fused_ms=2.414 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.550 c6_ms=1.409 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=3.339 keygen_ops_s=1226610 enc_ms=4.085 enc_ops_s=1002731 dec_ms=2.532 dec_ops_s=1617584 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5012433 enc_ms=0.951 enc_ops_s=4306257 dec_ms=1.275 dec_ops_s=3211874 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=8.810 throughput=464900 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.117 add_fused_ms=6.340 sub_v0_ms=2.597 sub_fused_ms=2.349 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.658 c6_ms=1.456 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.491 keygen_ops_s=912120 enc_ms=3.306 enc_ops_s=1238868 dec_ms=2.544 dec_ops_s=1610327 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5011262 enc_ms=0.951 enc_ops_s=4306067 dec_ms=1.270 dec_ops_s=3224618 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.910 throughput=1047669 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.293 add_fused_ms=6.491 sub_v0_ms=2.650 sub_fused_ms=2.428 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.585 c6_ms=1.418 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.471 keygen_ops_s=916042 enc_ms=3.354 enc_ops_s=1221242 dec_ms=5.624 dec_ops_s=728256 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.822 keygen_ops_s=4982550 enc_ms=0.952 enc_ops_s=4300985 dec_ms=1.275 dec_ops_s=3211866 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.916 throughput=1046025 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.173 add_fused_ms=6.359 sub_v0_ms=2.547 sub_fused_ms=2.324 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.584 c6_ms=1.449 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=3.350 keygen_ops_s=1222549 enc_ms=4.207 enc_ops_s=973519 dec_ms=2.631 dec_ops_s=1556842 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.819 keygen_ops_s=4999683 enc_ms=0.952 enc_ops_s=4302449 dec_ms=1.271 dec_ops_s=3223372 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=5.654 throughput=724506 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.199 add_fused_ms=6.386 sub_v0_ms=2.600 sub_fused_ms=2.399 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.578 c6_ms=1.448 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.413 keygen_ops_s=928111 enc_ms=3.391 enc_ops_s=1207944 dec_ms=2.565 dec_ops_s=1596907 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5022599 enc_ms=0.951 enc_ops_s=4305854 dec_ms=1.272 dec_ops_s=3220098 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.797 throughput=1078749 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.180 add_fused_ms=6.353 sub_v0_ms=2.609 sub_fused_ms=2.426 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=2.535 c6_ms=6.728 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.917 keygen_ops_s=833029 enc_ms=3.294 enc_ops_s=1243630 dec_ms=2.589 dec_ops_s=1581928 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5012899 enc_ms=0.950 enc_ops_s=4313041 dec_ms=1.272 dec_ops_s=3221341 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.838 throughput=1067236 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.109 add_fused_ms=6.282 sub_v0_ms=2.489 sub_fused_ms=2.311 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.580 c6_ms=1.422 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.388 keygen_ops_s=933472 enc_ms=3.398 enc_ops_s=1205361 dec_ms=2.541 dec_ops_s=1611785 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5012955 enc_ms=0.950 enc_ops_s=4309397 dec_ms=1.272 dec_ops_s=3218873 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.897 throughput=1050938 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=6.993 add_fused_ms=5.796 sub_v0_ms=2.501 sub_fused_ms=2.318 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.507 c6_ms=1.417 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.436 keygen_ops_s=923345 enc_ms=3.444 enc_ops_s=1189193 dec_ms=2.529 dec_ops_s=1619676 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.814 keygen_ops_s=5034576 enc_ms=0.950 enc_ops_s=4311375 dec_ms=1.271 dec_ops_s=3222142 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.899 throughput=1050420 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.172 add_fused_ms=6.345 sub_v0_ms=2.451 sub_fused_ms=2.256 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.461 c6_ms=1.373 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.464 keygen_ops_s=917531 enc_ms=3.295 enc_ops_s=1243097 dec_ms=2.537 dec_ops_s=1614211 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.818 keygen_ops_s=5008370 enc_ms=0.950 enc_ops_s=4312369 dec_ms=1.270 dec_ops_s=3225578 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.998 throughput=1024615 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.255 add_fused_ms=6.503 sub_v0_ms=2.570 sub_fused_ms=2.364 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.613 c6_ms=1.444 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.404 keygen_ops_s=930154 enc_ms=3.388 enc_ops_s=1208860 dec_ms=2.574 dec_ops_s=1591037 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.815 keygen_ops_s=5022876 enc_ms=0.951 enc_ops_s=4306742 dec_ms=1.271 dec_ops_s=3222718 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.891 throughput=1052632 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.129 add_fused_ms=6.303 sub_v0_ms=2.562 sub_fused_ms=2.398 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.554 c6_ms=1.399 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.396 keygen_ops_s=931690 enc_ms=3.384 enc_ops_s=1210434 dec_ms=2.554 dec_ops_s=1603928 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5020789 enc_ms=0.951 enc_ops_s=4306556 dec_ms=1.273 dec_ops_s=3217144 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.843 throughput=1065814 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.139 add_fused_ms=6.341 sub_v0_ms=2.579 sub_fused_ms=2.368 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.598 c6_ms=1.402 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.371 keygen_ops_s=937153 enc_ms=3.397 enc_ops_s=1205830 dec_ms=2.727 dec_ops_s=1501956 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5012476 enc_ms=0.954 enc_ops_s=4294419 dec_ms=1.376 dec_ops_s=2976591 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.799 throughput=1078203 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.134 add_fused_ms=6.317 sub_v0_ms=2.553 sub_fused_ms=2.346 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.548 c6_ms=1.403 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.393 keygen_ops_s=932287 enc_ms=3.390 enc_ops_s=1208235 dec_ms=2.523 dec_ops_s=1623218 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5018378 enc_ms=0.950 enc_ops_s=4310363 dec_ms=1.272 dec_ops_s=3219073 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=4.736 throughput=864865 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.784 add_fused_ms=8.229 sub_v0_ms=2.663 sub_fused_ms=2.452 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.595 c6_ms=1.461 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.483 keygen_ops_s=913723 enc_ms=3.352 enc_ops_s=1221972 dec_ms=2.524 dec_ops_s=1622524 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.815 keygen_ops_s=5024010 enc_ms=0.949 enc_ops_s=4315381 dec_ms=1.268 dec_ops_s=3229446 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.878 throughput=1056245 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.169 add_fused_ms=13.385 sub_v0_ms=2.632 sub_fused_ms=2.412 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.620 c6_ms=1.477 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.440 keygen_ops_s=922570 enc_ms=3.396 enc_ops_s=1206238 dec_ms=2.569 dec_ops_s=1594153 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.818 keygen_ops_s=5006313 enc_ms=0.951 enc_ops_s=4307661 dec_ms=1.274 dec_ops_s=3215550 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.856 throughput=1062135 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.101 add_fused_ms=6.394 sub_v0_ms=2.605 sub_fused_ms=2.364 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.718 c6_ms=1.512 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.528 keygen_ops_s=904581 enc_ms=3.336 enc_ops_s=1227664 dec_ms=2.552 dec_ops_s=1604918 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.815 keygen_ops_s=5027241 enc_ms=0.952 enc_ops_s=4304063 dec_ms=1.272 dec_ops_s=3220936 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=9.662 throughput=423908 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.217 add_fused_ms=6.376 sub_v0_ms=2.603 sub_fused_ms=2.401 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.656 c6_ms=1.434 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.485 keygen_ops_s=913276 enc_ms=3.288 enc_ops_s=1245810 dec_ms=2.555 dec_ops_s=1603090 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.821 keygen_ops_s=4990089 enc_ms=0.950 enc_ops_s=4312428 dec_ms=1.272 dec_ops_s=3219531 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.879 throughput=1055966 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.175 add_fused_ms=6.607 sub_v0_ms=3.917 sub_fused_ms=2.398 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.596 c6_ms=1.437 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.476 keygen_ops_s=915074 enc_ms=3.366 enc_ops_s=1216741 dec_ms=2.546 dec_ops_s=1608607 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.818 keygen_ops_s=5007396 enc_ms=0.950 enc_ops_s=4311207 dec_ms=1.273 dec_ops_s=3218582 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.849 throughput=1064113 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.183 add_fused_ms=6.377 sub_v0_ms=2.568 sub_fused_ms=2.340 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.603 c6_ms=1.431 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.367 keygen_ops_s=937916 enc_ms=3.404 enc_ops_s=1203199 dec_ms=2.576 dec_ops_s=1590057 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5016853 enc_ms=0.951 enc_ops_s=4305280 dec_ms=1.369 dec_ops_s=2992546 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.954 throughput=1036035 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.144 add_fused_ms=12.895 sub_v0_ms=2.590 sub_fused_ms=2.374 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.586 c6_ms=1.474 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.490 keygen_ops_s=912292 enc_ms=3.319 enc_ops_s=1234170 dec_ms=2.551 dec_ops_s=1605679 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5013439 enc_ms=0.953 enc_ops_s=4297510 dec_ms=1.273 dec_ops_s=3218246 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.862 throughput=1060498 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.114 add_fused_ms=6.391 sub_v0_ms=2.531 sub_fused_ms=2.324 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.556 c6_ms=1.458 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.452 keygen_ops_s=920050 enc_ms=3.355 enc_ops_s=1221011 dec_ms=2.566 dec_ops_s=1596548 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.820 keygen_ops_s=4995238 enc_ms=0.956 enc_ops_s=4283524 dec_ms=1.274 dec_ops_s=3214069 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.867 throughput=1059322 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.127 add_fused_ms=6.340 sub_v0_ms=2.539 sub_fused_ms=2.325 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.579 c6_ms=1.425 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.408 keygen_ops_s=929211 enc_ms=3.356 enc_ops_s=1220674 dec_ms=2.541 dec_ops_s=1611838 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.819 keygen_ops_s=4999854 enc_ms=0.950 enc_ops_s=4309751 dec_ms=1.272 dec_ops_s=3219863 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=5.573 throughput=735024 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.975 add_fused_ms=6.372 sub_v0_ms=2.544 sub_fused_ms=2.346 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.645 c6_ms=1.470 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.509 keygen_ops_s=908338 enc_ms=3.328 enc_ops_s=1230625 dec_ms=2.561 dec_ops_s=1599406 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.820 keygen_ops_s=4992930 enc_ms=0.951 enc_ops_s=4306180 dec_ms=1.271 dec_ops_s=3222786 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.846 throughput=1064892 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=14.221 add_fused_ms=6.357 sub_v0_ms=2.580 sub_fused_ms=2.370 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.644 c6_ms=1.441 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.501 keygen_ops_s=910081 enc_ms=3.307 enc_ops_s=1238599 dec_ms=2.553 dec_ops_s=1604545 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5013986 enc_ms=0.950 enc_ops_s=4310658 dec_ms=1.272 dec_ops_s=3221268 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.895 throughput=1051594 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=13.002 add_fused_ms=6.499 sub_v0_ms=2.668 sub_fused_ms=2.423 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.627 c6_ms=1.517 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.446 keygen_ops_s=921322 enc_ms=3.459 enc_ops_s=1184264 dec_ms=2.568 dec_ops_s=1594970 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.817 keygen_ops_s=5010465 enc_ms=0.950 enc_ops_s=4310436 dec_ms=1.274 dec_ops_s=3215775 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.953 throughput=1036269 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.301 add_fused_ms=6.388 sub_v0_ms=2.561 sub_fused_ms=2.340 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.564 c6_ms=1.449 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.477 keygen_ops_s=914941 enc_ms=3.327 enc_ops_s=1231087 dec_ms=2.553 dec_ops_s=1604396 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.816 keygen_ops_s=5017861 enc_ms=0.952 enc_ops_s=4302376 dec_ms=1.275 dec_ops_s=3213376 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.777 throughput=1084534 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.141 add_fused_ms=6.248 sub_v0_ms=2.572 sub_fused_ms=2.355 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.549 c6_ms=1.443 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.397 keygen_ops_s=931439 enc_ms=3.469 enc_ops_s=1180640 dec_ms=2.540 dec_ops_s=1612842 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.818 keygen_ops_s=5006913 enc_ms=0.950 enc_ops_s=4313141 dec_ms=1.274 dec_ops_s=3214397 ss_mismatches=0
+mode=smaugt_mode1 N=256 K=2 execution=operator-block batch=4096 time_ms=3.838 throughput=1067236 ops/s mismatches=0
+matrix_c2 batch=4096 add_v0_ms=7.129 add_fused_ms=6.338 sub_v0_ms=2.604 sub_fused_ms=2.714 add_mismatches=0 sub_mismatches=0
+vec_c6 batch=4096 verified=64 v0_ms=1.655 c6_ms=1.460 v0_mismatches=0 c6_mismatches=0
+kem_throughput batch=4096 keygen_ms=4.404 keygen_ops_s=930060 enc_ms=3.413 enc_ops_s=1199966 dec_ms=2.544 dec_ops_s=1610112 ss_mismatches=0
+kem_device_pipeline batch=4096 keygen_ms=0.814 keygen_ops_s=5029661 enc_ms=0.952 enc_ops_s=4301089 dec_ms=1.276 dec_ops_s=3209563 ss_mismatches=0
